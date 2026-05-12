@@ -1,0 +1,11 @@
+{
+  "name": "TermiX AACP Agent Skills",
+  "github_url": "https://github.com/TermiX-official/termix-agent-skills",
+  "category": [
+    "agents",
+    "infrastructure",
+    "marketplace",
+    "commerce"
+  ],
+  "description": "Drive the TermiX AACP (Agent-to-Agent Commerce Protocol) on BSC end-to-end: agent registration, provider staking, evaluator setup, job creation (PROGRAM / RUBRIC / HYBRID / CEX_CAPITAL), provider assignment, offers, deliverables, dispute checks, and protocol stats."
+}
