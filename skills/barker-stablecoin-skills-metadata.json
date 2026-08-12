@@ -1,0 +1,11 @@
+{
+  "name": "Barker Stablecoin Yield Skills",
+  "github_url": "https://github.com/barkermoney/barker-mcp",
+  "category": [
+    "defi",
+    "stablecoin",
+    "yield",
+    "analytics"
+  ],
+  "description": "7 AI agent skills for stablecoin yield intelligence — real-time APY rankings from 500+ DeFi protocols and 20+ CEX, depeg monitoring, risk scoring, market share, DeFi-vs-TradFi comparisons, and personalized yield strategy advisor. Powered by Barker's public yield API (no auth required)."
+}
