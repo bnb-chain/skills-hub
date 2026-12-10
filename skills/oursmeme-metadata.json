@@ -1,0 +1,11 @@
+{
+  "name": "OursMeme Perpetual DEX & Market Launchpad",
+  "github_url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
+  "category": [
+    "defi",
+    "trading",
+    "perpetuals",
+    "mcp"
+  ],
+  "description": "Query live Pyth quotes across 11 BNB Chain perpetual markets (BTC, ETH, SOL, BNB, HYPE, 24/7 Gold XAU, Silver XAG) with 0.02% / 0.035% OI-balancing fees and 0% profit haircut, and build unsigned EVM calldata or bounded SubaccountRouter sessions."
+}
