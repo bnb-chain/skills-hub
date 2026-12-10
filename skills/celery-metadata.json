@@ -1,6 +1,10 @@
 {
   "name": "Celery",
   "github_url": "https://github.com/celery-pub/celery-agent",
-  "category": ["bnb-chain", "gaming", "ai-agent"],
-  "description": "Inspect and plan actions for Celery, an on-chain pixel-card game on BNB Smart Chain. The Skill, CLI, and local MCP client can simulate and prepare transactions; the user's wallet handles signing and execution."
+  "category": [
+    "bnb-chain",
+    "gaming",
+    "ai-agent"
+  ],
+  "description": "Inspect and prepare Celery BNB Chain card-game actions; the user's wallet signs and Agent ID is optional. Paid draws may wait without refund, and some CELERY approvals can be unlimited."
 }
