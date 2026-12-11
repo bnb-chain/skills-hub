@@ -1,0 +1,10 @@
+{
+  "name": "Celery",
+  "github_url": "https://github.com/celery-pub/celery-agent",
+  "category": [
+    "bnb-chain",
+    "gaming",
+    "ai-agent"
+  ],
+  "description": "Local Skill, CLI and MCP for Celery, a BNB Chain card game with paid BNB draws normally settled automatically by a keeper. Agent ID is optional; wallet owners approve actions, paid requests cannot be refunded, and some CELERY actions can request unlimited approval."
+}
